@@ -8,9 +8,9 @@
 
 支持 V2EX、IT之家、爱范儿与自定义 RSS 2.0 / Atom 1.0，2MB+ 轻量安装包、零广告、左手拇指单手交互与 120Hz 原生丝滑体验。
 
-[![Release](https://img.shields.io/github/v/release/gongzi/Skim?style=flat-square&color=1f6feb&label=Release)](https://github.com/gongzi/Skim/releases)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/gongzi/Skim/releases)
-[![APK Size](https://img.shields.io/badge/APK-1.9%20MB-18191B?style=flat-square)](https://github.com/gongzi/Skim/releases)
+[![Release](https://img.shields.io/github/v/release/gongzi/Skim?style=flat-square&color=1f6feb&label=Release)](https://github.com/gongzi/SkimUpdate/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/gongzi/SkimUpdate/releases)
+[![APK Size](https://img.shields.io/badge/APK-1.9%20MB-18191B?style=flat-square)](https://github.com/gongzi/SkimUpdate/releases)
 
 
 [界面预览](#界面预览) · [核心特性](#核心特性) · [安装与更新](#安装与更新) · [私有反代配置](#私有反代配置) 
@@ -76,12 +76,12 @@
 
 ## 核心特性
 
-- **极简设计语言**：灵感源自 Gemini / ChatGPT 移动端，无开屏广告、无推广卡片、无后台常驻进程。
-- **多源聚合与自定义 RSS**：内置 **V2EX**、**IT之家（含热评）**、**少数派（完整正文与头图）**、**爱范儿**，支持任意 RSS 2.0 / Atom 1.0 订阅源，并在系统设置中置顶最常用的 4 个源到抽屉拇指区。
+- **极简设计语言**：简洁界面，无开屏广告、无推广卡片、无后台常驻进程。
+- **多源聚合与自定义 RSS**：内置 **V2EX**、**IT之家（含热评）**、**爱范儿**等开放RSS知名内容站点，支持任意 RSS 2.0 / Atom 1.0 订阅源，并在系统设置中置顶最常用的源到抽屉拇指区。
 - **V2EX 深度适配**：同时支持个人访问令牌（PAT）与 WebView Cookie 登录，自动每日签到、提醒通知、节点导航、回复与感谢，以及智能楼中楼树状归拢。
 - **分来源离线缓存**：登机或无网前一键缓存指定来源的正文、评论与图片；针对 V2EX 内置配额熔断保护。
 - **零服务端隐私安全**：全部数据存于本地；支持 Storage Access Framework (SAF) 定时自动备份与口令派生的 **AES-256-GCM** 凭证加密导出。
-- **极致体积与流畅度**：Release + R8 全量代码混淆与资源压缩 + ART Baseline Profile 预编译，安装包仅 **1.9 MB**。
+- **极致体积与流畅度**：Release + R8 全量代码混淆与资源压缩 + ART Baseline Profile 预编译，安装包仅 **2MB+**。
 
 ---
 
@@ -94,10 +94,7 @@
 ### 方式二：应用内自动检测更新
 
 > [!IMPORTANT]
-> **首次配置提示**：为保持源码开源干净，客户端默认不硬编码个人仓库。请在安装后进入 **设置 → 关于与检查更新**，填入 `gongzi/Skim` 并点击 **保存并检查更新**，即可在后续直接检测并一键覆盖安装新版本。
-
-> [!TIP]
-> **覆盖升级签名说明**：如使用个人签名证书发布 Release，请确保每次构建使用同一套 `.jks` 密钥库文件（如 `skim-release.jks`），避免系统提示签名冲突。
+> **应用内检测**：请在安装后进入 **设置 → 关于与检查更新**，检测并查看更新内容并可一键覆盖安装新版本。
 
 ---
 

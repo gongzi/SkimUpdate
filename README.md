@@ -10,7 +10,7 @@
 
 [![Release](https://img.shields.io/github/v/release/gongzi/Skim?style=flat-square&color=1f6feb&label=Release)](https://github.com/gongzi/SkimUpdate/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/gongzi/SkimUpdate/releases)
-[![APK Size](https://img.shields.io/badge/APK-1.9%20MB-18191B?style=flat-square)](https://github.com/gongzi/SkimUpdate/releases)
+[![APK Size](https://img.shields.io/badge/APK-2.0%20MB-18191B?style=flat-square)](https://github.com/gongzi/SkimUpdate/releases)
 
 
 [界面预览](#界面预览) · [核心特性](#核心特性) · [安装与更新](#安装与更新) · [私有反代配置](#私有反代配置) 

@@ -6,7 +6,7 @@
 
 **撇去浮沫，只留精华 · 极简原生 Android 多源阅读器**
 
-支持 V2EX、IT之家、少数派、爱范儿与自定义 RSS 2.0 / Atom 1.0，1.9 MB 轻量安装包、零广告、左手拇指单手交互与 120Hz 原生丝滑体验。
+支持 V2EX、IT之家、爱范儿与自定义 RSS 2.0 / Atom 1.0，2MB+ 轻量安装包、零广告、左手拇指单手交互与 120Hz 原生丝滑体验。
 
 [![Release](https://img.shields.io/github/v/release/gongzi/Skim?style=flat-square&color=1f6feb&label=Release)](https://github.com/gongzi/Skim/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/gongzi/Skim/releases)

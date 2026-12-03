@@ -2,110 +2,132 @@
 
 <img src="docs/images/logo.svg" width="76" height="76" alt="Skim Logo" />
 
-Skim
+# Skim
 
-撇去浮沫，只留精华 · 极简原生 Android 多源阅读器
+**撇去浮沫，只留精华 · 极简原生 Android 多源阅读器**
 
-支持聚合阅读、V2EX、IT之家及任意 RSS 2.0 / Atom 1.0 订阅源。约 2 MB 轻量安装包、零广告、零后台常驻，专注纯粹的单手阅读体验。
+支持 V2EX、IT之家、少数派、爱范儿与自定义 RSS 2.0 / Atom 1.0，1.9 MB 轻量安装包、零广告、左手拇指单手交互与 120Hz 原生丝滑体验。
 
-Release
-Android
-APK Size
+[![Release](https://img.shields.io/github/v/release/gongzi/Skim?style=flat-square&color=1f6feb&label=Release)](https://github.com/gongzi/Skim/releases)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/gongzi/Skim/releases)
+[![APK Size](https://img.shields.io/badge/APK-1.9%20MB-18191B?style=flat-square)](https://github.com/gongzi/Skim/releases)
 
-下载安装 · 界面预览 · 核心特性 · 常见问题
+
+[界面预览](#界面预览) · [核心特性](#核心特性) · [安装与更新](#安装与更新) · [私有反代配置](#私有反代配置) 
 
 </div>
 
-本仓库为 Skim 官方安装包发布与更新通道，仅提供正式签名版 .apk 发布与更新日志，不含应用源码。
+---
 
-下载与更新
-
-方式一：下载最新版 APK
-
-前往 Releases 页面 下载最新的 Skim-v*.apk 直接安装（支持 Android 8.0 及以上系统）。
-
-方式二：应用内一键检查更新
-
-安装完成后，进入 设置 → 当前版本 即可自动检测最新版本并在应用内直接下载覆盖安装（已内置国内加速更新通道，无需代理即可正常检查与下载）。
-
-界面预览
+## 界面预览
 
 <table>
-<tr>
-<th width="50%">左手抽屉导航（浅色）</th>
-<th width="50%">左手抽屉导航（深色）</th>
-</tr>
-<tr>
-<td align="center">
-<img src="docs/screenshots/drawer-light.jpg" width="240" alt="左手抽屉浅色" />
-<br />
-<sub>高频信息源固定在左手拇指自然落点，支持聚合阅读与自定义固定数量和排序。</sub>
-</td>
-<td align="center">
-<img src="docs/screenshots/drawer-dark.jpg" width="240" alt="左手抽屉深色" />
-<br />
-<sub>跟随系统或一键切换夜间纯黑高对比界面，夜间阅读柔和不刺眼。</sub>
-</td>
-</tr>
-<tr>
-<th>智能楼中楼 & 对话树（浅色）</th>
-<th>智能楼中楼 & 对话树（深色）</th>
-</tr>
-<tr>
-<td align="center">
-<img src="docs/screenshots/thread-light.jpg" width="240" alt="楼中楼浅色" />
-<br />
-<sub>自动将平铺评论归拢为清晰对话树，支持「楼中楼 / 原楼层」一键切换与正文划词摘录笔记。</sub>
-</td>
-<td align="center">
-<img src="docs/screenshots/thread-dark.jpg" width="240" alt="楼中楼深色" />
-<br />
-<sub>正文多图九宫格预览、真全屏画廊缩放、原图保存与一键定位文中位置。</sub>
-</td>
-</tr>
-<tr>
-<th>分来源后台离线缓存</th>
-<th>SAF 自动备份 & AES-256 加密</th>
-</tr>
-<tr>
-<td align="center">
-<img src="docs/screenshots/offline-light.jpg" width="240" alt="离线缓存" />
-<br />
-<sub>登机或无网前一键后台缓存正文、评论与配图，退出页面仍持续在后台完成。</sub>
-</td>
-<td align="center">
-<img src="docs/screenshots/backup-dark.jpg" width="240" alt="加密备份与恢复" />
-<br />
-<sub>订阅源、收藏、阅读笔记与设置全量本地加密备份，换机一键还原。</sub>
-</td>
-</tr>
+  <tr>
+    <th width="50%">左手四段式抽屉（浅色）</th>
+    <th width="50%">左手四段式抽屉（深色）</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/drawer-light.jpg" width="240" alt="左手抽屉浅色" />
+      <br />
+      <sub>高频信息源固定在左手拇指自然落点，顶部留白，一键直达提醒、签到与节点。</sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/drawer-dark.jpg" width="240" alt="左手抽屉深色" />
+      <br />
+      <sub>跟随系统或一键切换夜间纯黑高对比界面，夜间阅读柔和不刺眼。</sub>
+    </td>
+  </tr>
+  <tr>
+    <th>智能楼中楼 & 对话树（浅色）</th>
+    <th>智能楼中楼 & 对话树（深色）</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/thread-light.jpg" width="240" alt="楼中楼浅色" />
+      <br />
+      <sub>自动将 V2EX 平铺楼层归拢为清晰对话树，支持「楼中楼 / 原楼层」一键切换。</sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/thread-dark.jpg" width="240" alt="楼中楼深色" />
+      <br />
+      <sub>点击图片进入纯黑真全屏画廊（无系统灰边），支持双指缩放与原图保存。</sub>
+    </td>
+  </tr>
+  <tr>
+    <th>分来源离线缓存中心</th>
+    <th>SAF 自动备份 & AES-256 加密</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="docs/screenshots/offline-light.jpg" width="240" alt="离线缓存" />
+      <br />
+      <sub>按来源勾选并指定 10 / 20 / 30 / 50 / 全部条数，一次落盘正文、评论与配图。</sub>
+    </td>
+    <td align="center">
+      <img src="docs/screenshots/backup-dark.jpg" width="240" alt="加密备份与恢复" />
+      <br />
+      <sub>授权本地目录静默备份，登录态与私有反代密钥经 PBKDF2 + AES-256-GCM 加密。</sub>
+    </td>
+  </tr>
 </table>
 
-核心特性
+---
 
-极简纯黑白视觉：无开屏广告、无信息流推广、无后台常驻进程，提供浅色 / 深色与四档字号适配。
+## 核心特性
 
-聚合阅读 & 自由管理信息源：支持把多个来源合并到统一时间线（可按未读筛选）；内置 V2EX、IT之家及精选公开 RSS 一键订阅（少数派、爱范儿、机核、异次元软件世界、小众软件、极客公园等），也支持添加任意标准 RSS 2.0 / Atom 1.0 地址；所有源均可自由排序、固定或移除。
+- **极简设计语言**：灵感源自 Gemini / ChatGPT 移动端，无开屏广告、无推广卡片、无后台常驻进程。
+- **多源聚合与自定义 RSS**：内置 **V2EX**、**IT之家（含热评）**、**少数派（完整正文与头图）**、**爱范儿**，支持任意 RSS 2.0 / Atom 1.0 订阅源，并在系统设置中置顶最常用的 4 个源到抽屉拇指区。
+- **V2EX 深度适配**：同时支持个人访问令牌（PAT）与 WebView Cookie 登录，自动每日签到、提醒通知、节点导航、回复与感谢，以及智能楼中楼树状归拢。
+- **分来源离线缓存**：登机或无网前一键缓存指定来源的正文、评论与图片；针对 V2EX 内置配额熔断保护。
+- **零服务端隐私安全**：全部数据存于本地；支持 Storage Access Framework (SAF) 定时自动备份与口令派生的 **AES-256-GCM** 凭证加密导出。
+- **极致体积与流畅度**：Release + R8 全量代码混淆与资源压缩 + ART Baseline Profile 预编译，安装包仅 **1.9 MB**。
 
-深度阅读体验：
+---
 
-长文章节目录：自动识别长文标题，右侧极简刻痕条滑动预览章节并附触觉反馈，松手直达对应章节。
+## 安装与更新
 
-正文划词摘录笔记：在正文中自由选择文字即可摘录为笔记并附个人批注，与「收藏」统一收纳，清缓存不丢失，点击笔记可直达原文对应位置。
+### 方式一：直接下载安装包
 
-多图总览与全屏画廊：正文图片 ≥ 4 张时自动提供九宫格缩略图总览，支持双指缩放、保存原图到 Pictures/Skim 及跳转至文中位置。
+前往 [GitHub Releases](https://github.com/gongzi/SkimUpdate/releases) 下载最新版本的 `.apk` 安装包（支持 Android 8.0 及以上系统）。
 
-V2EX 深度适配：支持内置网页登录与 API 2.0 令牌（PAT），提供每日签到、提醒通知、节点浏览、楼中楼对话树、回复与感谢，以及可选的自定义反代配置。
+### 方式二：应用内自动检测更新
 
-本地离线与隐私优先：全部数据仅存于本机；支持分来源离线缓存与本地目录定时自动备份，登录凭证采用 PBKDF2 + AES-256-GCM 加密导出。
+> [!IMPORTANT]
+> **首次配置提示**：为保持源码开源干净，客户端默认不硬编码个人仓库。请在安装后进入 **设置 → 关于与检查更新**，填入 `gongzi/Skim` 并点击 **保存并检查更新**，即可在后续直接检测并一键覆盖安装新版本。
 
-常见问题
+> [!TIP]
+> **覆盖升级签名说明**：如使用个人签名证书发布 Release，请确保每次构建使用同一套 `.jks` 密钥库文件（如 `skim-release.jks`），避免系统提示签名冲突。
 
-覆盖安装时提示签名冲突？
-请确认此前安装的是本仓库发布的正式签名版本；如曾安装过非官方调试包，卸载后重新安装即可（卸载前建议先在「设置 → 备份与恢复」导出备份文件）。
+---
 
-清空离线缓存会影响收藏和笔记吗？
-不会。收藏文章与阅读笔记独立存储，与离线缓存完全隔离，清空缓存后仍可正常浏览并在线跳转原文。
+## 私有反代配置（可选）
 
-无法直连 V2EX 怎么办？
-可在「设置 → 管理账号 → V2EX → 网络与私有反代」中填入自己部署的反代域名；如不看 V2EX，也可在「信息源管理」中直接移除，相关账号与配额设置会自动隐藏。
+Skim 默认直连各站点官网；如需在无本地代理环境下免梯访问 V2EX，可部署一个极简 Cloudflare Worker 并在 **设置 → 管理账号 → V2EX** 填入自定义反代域名与密钥：
+
+```js
+export default {
+  async fetch(request) {
+    const key = request.headers.get("X-Sift-Key");
+    if (key !== "YOUR_PRIVATE_KEY") {
+      return new Response("Forbidden", { status: 403 });
+    }
+    const target = new URL(request.url);
+    target.hostname = "www.v2ex.com";
+    const headers = new Headers(request.headers);
+    headers.set("Host", "www.v2ex.com");
+    return fetch(target.toString(), {
+      method: request.method,
+      headers,
+      redirect: "manual",
+      body: ["GET", "HEAD"].includes(request.method) ? undefined : request.body
+    });
+  }
+};
+```
+
+> [!NOTE]
+> 请将脚本中的 `YOUR_PRIVATE_KEY` 替换为你自己的随机密钥，并在应用内填入完全一致的 `X-Sift-Key`（注意粘贴时不要包含多余换行符）。
+
+---
+
